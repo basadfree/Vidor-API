@@ -1,0 +1,18 @@
+name: my-video-app
+image_url: ""
+container:
+  resources:
+    cpu: 2 # Number of CPU cores
+    gpu: 1 # Number of GPUs to use
+    gpu_type: rtx3090 # Or another GPU type if you prefer
+    ram_mb: 16000 # 16GB of RAM
+  command:
+    - uvicorn
+    - app:app
+    - --host
+    - 0.0.0.0
+    - --port
+    - "8000"
+  ports:
+    - container_port: 8000
+      name: http
