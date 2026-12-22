@@ -7,7 +7,7 @@ modelscope==1.11.0
 torch==2.1.0
 diffusers==0.27.2
 huggingface_hub==0.23.0
-transformers==4.30.2
+transformers==5.25.0
 sentencepiece==0.1.99
 opencv-python==4.8.0.76
 ffmpeg-python==0.2.0
