@@ -8,6 +8,6 @@ torch==2.1.0
 diffusers==0.27.2
 huggingface_hub==0.23.0
 transformers==4.30.2
-sentencepiece==0.1.99
+sentencepiece==0.2.1
 opencv-python==4.8.0.76
 ffmpeg-python==0.2.0
